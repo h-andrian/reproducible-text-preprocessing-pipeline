@@ -1,0 +1,17 @@
+# .gitignore
+# Folder yang tidak perlu di-upload ke GitHub
+
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Data besar
+src/data/raw/*.csv
+src/data/processed/*
+
+# Log files
+logs/*
+
+# Environment variables
+.env

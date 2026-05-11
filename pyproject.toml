@@ -1,0 +1,16 @@
+# pyproject.toml
+[project]
+name = "reproducible-text-preprocessing-pipeline"
+version = "0.1.0"
+description = "Pipeline ETL reproducible untuk preprocessing review e-commerce"
+authors = [{ name = "h-andrian" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "torch",
+    "pandas",
+    "matplotlib",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
